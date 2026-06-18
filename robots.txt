@@ -1,0 +1,27 @@
+User-agent: *
+Allow: /
+Allow: /26.6.18/
+
+User-agent: Googlebot
+Allow: /
+Allow: /26.6.18/
+
+User-agent: Googlebot-Mobile
+Allow: /
+Allow: /26.6.18/
+
+User-agent: Googlebot-Image
+Allow: /
+Allow: /26.6.18/
+
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: Google-Scholar
+Allow: /
+Allow: /26.6.18/
+
+Sitemap: /sitemap.xml
